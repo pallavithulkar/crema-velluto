@@ -10,6 +10,7 @@ Welcome to **CREMA VELLUTO**, a high-end, editorial web application for a premie
 
 - **GitHub Repository**: [https://github.com/pallavithulkar/crema-velluto](https://github.com/pallavithulkar/crema-velluto)
 - **Local Dev Server**: `http://localhost:3000`
+- deploy link- https://dynamic-eclair-557764.netlify.app/
 
 ---
 
