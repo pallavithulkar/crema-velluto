@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CREMA VELLUTO — A luxury Italian gelateria and pastry atelier. Slow-churned gelato, handcrafted pastries, and an invitation to the real thing.">
+    <meta name="theme-color" content="#2C1810">
+
+    <title>CREMA VELLUTO — Gelateria Italiana</title>
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Headroom.js -->
+    <script src="https://unpkg.com/headroom.js@0.12.0/dist/headroom.min.js"></script>
+
+    <!-- Site styles -->
+    <link rel="stylesheet" href="css/style.css?v=11.0">
+</head>
+<body>
+    <!-- Top reading scroll progress bar -->
+    <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+
+    <!-- ====================================================
+         HEADER / NAVIGATION
+    ===================================================== -->
+    <header class="site-header headroom" id="site-header">
+        <a href="#" class="site-logo" aria-label="CREMA VELLUTO — Home">Crema<span>.</span></a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#gelato">Gelato</a>
+            <a href="#collection">Collection</a>
+            <a href="#exploded">Craft</a>
+            <a href="#pastries">Pastries</a>
+            <a href="#about">Story</a>
+            <button class="ai-trigger" aria-label="Open AI Concierge" aria-expanded="false" aria-controls="ai-panel">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                    <circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.2"/>
+                    <path d="M5 5.5C5 4.4 5.9 3.5 7 3.5s2 .9 2 2c0 1.5-2 2-2 3.5M7 9.5v1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                </svg>
+                AI Concierge
+            </button>
+        </nav>
+
+        <!-- Cart trigger -->
+        <button class="cart-trigger" id="cart-trigger" aria-label="Open cart" aria-expanded="false" aria-controls="cart-drawer">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M2 3h2l2.5 9h9l2-6H6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="9" cy="17" r="1.2" fill="currentColor"/>
+                <circle cx="15" cy="17" r="1.2" fill="currentColor"/>
+            </svg>
+            <span class="cart-count" id="cart-count" aria-live="polite" aria-atomic="true">0</span>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Navigation menu">
+        <nav>
+            <a href="#gelato">Gelato</a>
+            <a href="#collection">Collection</a>
+            <a href="#exploded">Craft</a>
+            <a href="#pastries">Pastries</a>
+            <a href="#about">Story</a>
+            <button class="ai-trigger" id="ai-trigger-mobile" aria-label="Open AI Concierge">AI Concierge</button>
+        </nav>
+    </div>
+
+    <!-- ====================================================
+         HERO — scroll-controlled video
+    ===================================================== -->
+    <section class="hero" id="hero" aria-label="Welcome to CREMA VELLUTO">
+        <video
+            class="hero-video"
+            id="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/images/Crema Velluto Gelateria at Blue Hour.png"
+            aria-hidden="true"
+        >
+            <source src="assets/videos/🎬_SCENE_—_GELATERIA_EXPERIE_gwr_video_mvp.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay">
+            <p class="hero-eyebrow">Gelateria Italiana</p>
+            <h1 class="hero-title">CREMA<br>VELLUTO</h1>
+            <p class="hero-subtitle">An invitation to experience the real thing.</p>
+            <a href="#collection" class="hero-cta">Explore the Gelato</a>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-line"></span>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 01 — GELATO INTRO / CATEGORIES
+    ===================================================== -->
+    <section class="section gelato-intro" id="gelato" aria-labelledby="gelato-intro-title">
+        <div class="section-inner">
+            <p class="section-label">The Gelato</p>
+            <h2 class="section-title" id="gelato-intro-title">Made slowly.<br>Finished by hand.</h2>
+            <div class="section-divider"></div>
+            <p class="section-intro">Each flavour begins with whole milk, fresh cream and the named ingredient — nothing added that does not need to be there.</p>
+
+            <!-- Category strip -->
+            <div class="category-strip" role="list" aria-label="Flavour categories">
+                <button class="category-pill" data-filter="all" role="listitem">All</button>
+                <button class="category-pill" data-filter="pistachio" role="listitem">Pistachio</button>
+                <button class="category-pill" data-filter="chocolate" role="listitem">Chocolate</button>
+                <button class="category-pill" data-filter="vanilla" role="listitem">Vanilla</button>
+                <button class="category-pill" data-filter="hazelnut" role="listitem">Hazelnut</button>
+                <button class="category-pill" data-filter="fruit" role="listitem">Fruit</button>
+                <button class="category-pill" data-filter="seasonal" role="listitem">Seasonal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 02 — GELATO COLLECTION (horizontal scroll)
+         Pinned: 280vh tall, track translates horizontally
+    ===================================================== -->
+    <section class="horizontal-section" id="collection" aria-label="Gelato Collection">
+        <div class="hs-sticky">
+            <div class="hs-header">
+                <p class="section-label">The Collection</p>
+                <h2 class="section-title hs-title">Twelve flavours.<br>Twelve ways to begin.</h2>
+            </div>
+            <div class="hs-track" id="gelato-track" data-direction="left">
+                <!-- Cards injected by main.js from CV_DATA.GELATO -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 03 — EXPLODED VIEW (scroll-controlled video)
+    ===================================================== -->
+    <section class="exploded-section" id="exploded" aria-label="How a gelato is assembled">
+        <div class="exploded-sticky">
+            <div class="exploded-video-wrap">
+                <video
+                    class="exploded-video"
+                    id="exploded-video"
+                    preload="auto"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    poster="assets/images/Exploded Gelato Sundae in a Warm Café.png"
+                    aria-label="Exploded view of a gelato sundae — layers separate as the video plays"
+                >
+                    <source src="assets/videos/deep_exploded_gwr_video_mvp.mp4" type="video/mp4">
+                </video>
+
+                <!-- Ingredient labels positioned around the component -->
+                <div class="ingredient-ring" aria-hidden="true">
+                    <span class="ingredient-label" data-threshold="0.10" style="--angle: -60deg; --dist: 180px;">Pistachio<br>Gelato</span>
+                    <span class="ingredient-label" data-threshold="0.25" style="--angle: 20deg; --dist: 180px;">Crisp<br>Wafer</span>
+                    <span class="ingredient-label" data-threshold="0.40" style="--angle: 100deg; --dist: 180px;">Roasted<br>Nuts</span>
+                    <span class="ingredient-label" data-threshold="0.55" style="--angle: 170deg; --dist: 180px;">Mascarpone<br>Cream</span>
+                    <span class="ingredient-label" data-threshold="0.70" style="--angle: 230deg; --dist: 180px;">Dark<br>Chocolate</span>
+                    <span class="ingredient-label" data-threshold="0.85" style="--angle: 300deg; --dist: 180px;">Fresh<br>Fruit</span>
+                    <span class="ingredient-label ingredient-label--final" data-threshold="1.00" style="--angle: 0deg; --dist: 180px;">The<br>Finished<br>Piece</span>
+                </div>
+            </div>
+
+            <div class="exploded-caption">
+                <p class="section-label">The Craft</p>
+                <h2 class="section-title">Ingredients.<br>Craft.<br>Assembly.</h2>
+                <div class="section-divider"></div>
+                <p>Every gelato begins as separate elements — then becomes one experience. Scroll to see how.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 04 — INGREDIENTS / CRAFT (still)
+    ===================================================== -->
+    <section class="section craft-section" id="craft" aria-labelledby="craft-title">
+        <div class="section-inner">
+            <div class="craft-grid">
+                <div class="craft-copy">
+                    <p class="section-label">The Philosophy</p>
+                    <h2 class="section-title" id="craft-title">Ingredients.<br>Craft.<br>Assembly.</h2>
+                    <div class="section-divider"></div>
+                    <p>Each gelato starts with whole milk, fresh cream, and the named ingredient. Nothing added that does not need to be there. The result is a product that tastes like the ingredient — not like a simulation of it.</p>
+                    <p>Pistachio from Bronte, hazelnut from Piedmont, vanilla from Madagascar, cherry from the mountain orchard. The flavour tells you where it came from.</p>
+                </div>
+                <div class="craft-visual">
+                    <div class="craft-img-wrap craft-img-wrap--primary">
+                        <img
+                            src="assets/images/Decadent Cherry Chocolate Sundae (1).png"
+                            alt="A cherry chocolate sundae — dark chocolate gelato, cherry compote, and mascarpone"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                    <div class="craft-img-wrap craft-img-wrap--secondary">
+                        <img
+                            src="assets/images/Strawberry Raspberry Pistachio Parfait.png"
+                            alt="A strawberry and raspberry parfait with pistachio crumble"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 05 — PASTRIES INTRO
+    ===================================================== -->
+    <section class="section pastries-intro" id="pastries" aria-labelledby="pastries-intro-title">
+        <div class="section-inner">
+            <p class="section-label">The Pâtisserie</p>
+            <h2 class="section-title" id="pastries-intro-title">Italian pastries,<br>handmade daily.</h2>
+            <div class="section-divider"></div>
+            <p class="section-intro">Pistachio, chocolate, fruit — the same ingredients that define the gelato define the pastry counter. They share the same kitchen.</p>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 06 — PASTRY COLLECTION (horizontal scroll, RIGHT→LEFT)
+    ===================================================== -->
+    <section class="horizontal-section horizontal-section--reverse" id="pastry-collection" aria-label="Pastry Collection">
+        <div class="hs-sticky">
+            <div class="hs-header">
+                <p class="section-label">The Collection</p>
+                <h2 class="section-title hs-title">Pastries and<br>their partners.</h2>
+            </div>
+            <div class="hs-track" id="pastry-track" data-direction="right">
+                <!-- Cards injected by main.js from CV_DATA.PASTRIES -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 07 — EXPERIENCE / ATMOSPHERE
+    ===================================================== -->
+    <section class="atmosphere-section" id="atmosphere" aria-label="The CREMA VELLUTO atmosphere">
+        <div class="atmosphere-bg" id="atmosphere-bg">
+            <img
+                src="assets/images/Crema Velluto Gelateria at Blue Hour.png"
+                alt="CREMA VELLUTO gelateria at blue hour — the counter lit in warm amber"
+                class="atmosphere-img"
+                loading="lazy"
+                decoding="async"
+            >
+        </div>
+        <div class="atmosphere-overlay" aria-hidden="true"></div>
+        <div class="atmosphere-content">
+            <p class="atmosphere-eyebrow">The Space</p>
+            <h2 class="atmosphere-title">Where time slows<br>and flavour speaks.</h2>
+            <p class="atmosphere-body">The gelateria holds its shape through the afternoon — marble counters, low light, the quiet precision of the person behind the counter. It is a space designed for the single act of choosing and receiving a cup or cone.</p>
+            <p class="atmosphere-body">Nothing else is asked of you here.</p>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 08 — ABOUT CREMA VELLUTO
+    ===================================================== -->
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-inner">
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="section-label">Our Story</p>
+                    <h2 class="section-title" id="about-title">The making<br>of CREMA VELLUTO.</h2>
+                    <div class="section-divider"></div>
+                    <p>CREMA VELLUTO began with a single question: what would a gelateria look like if it took its ingredients as seriously as its aesthetics?</p>
+                    <p>Not a patisserie that added gelato. Not a café that rebranded ice cream. A gelateria — built from the counter outward — where the product and the space carry the same weight of attention.</p>
+                    <p>Every flavour on the counter is made in-house, in small batches, to the same recipe. The pastry is baked the same morning it is served. The gelato is churned often enough that what you are eating is rarely more than a few hours old.</p>
+                    <p>That is the premise. Everything else follows from it.</p>
+                </div>
+                <aside class="about-visual" aria-label="A moment from the counter">
+                    <img
+                        class="about-visual-img"
+                        src="assets/images/Artisanal Gelato Tasting in a Cozy Café.png"
+                        alt="An artisanal gelato tasting on a café table — a moment of quiet attention"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                    <p class="about-visual-caption">From the counter — a tasting flight set down between orders.</p>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SECTION 09 — FINAL CTA
+    ===================================================== -->
+    <section class="final-cta-section" id="final-cta" aria-label="Visit CREMA VELLUTO">
+        <div class="final-cta-bg">
+            <img
+                src="assets/images/Luxury Trio Gelato with Pistachios.png"
+                alt="A luxury trio gelato with pistachios — the signature presentation"
+                loading="lazy"
+                decoding="async"
+            >
+        </div>
+        <div class="final-cta-content">
+            <p class="section-label">Come in.</p>
+            <h2 class="final-cta-title">CREMA VELLUTO</h2>
+            <p class="final-cta-subtitle">Gelateria Italiana</p>
+            <p class="final-cta-body">An invitation to experience the real thing.</p>
+            <div class="final-cta-actions">
+                <a href="#collection" class="hero-cta">Explore the Gelato</a>
+                <a href="#about" class="hero-cta hero-cta--secondary">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         FOOTER
+    ===================================================== -->
+    <footer class="site-footer" id="footer" aria-label="Site footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <p class="footer-logo">Crema<span>.</span></p>
+                <p class="footer-tagline">Gelateria Italiana</p>
+                <p class="footer-desc">Slow-churned gelato and handcrafted pastries, made in small batches, every day.</p>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Experience</p>
+                <ul class="footer-links">
+                    <li><a href="#gelato">The Gelato</a></li>
+                    <li><a href="#collection">The Collection</a></li>
+                    <li><a href="#exploded">The Craft</a></li>
+                    <li><a href="#pastries">Pastries</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <p class="footer-heading">Visit</p>
+                <ul class="footer-links footer-info">
+                    <li>Address — <em>placeholder</em></li>
+                    <li>City — <em>placeholder</em></li>
+                    <li>Hours — <em>placeholder</em></li>
+                    <li>Contact — <em>placeholder</em></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="footer-year"></span> CREMA VELLUTO. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ====================================================
+         AI CONCIERGE PANEL
+    ===================================================== -->
+    <div class="ai-panel" id="ai-panel" aria-hidden="true" role="dialog" aria-label="AI Concierge" aria-modal="true">
+        <div class="ai-panel-inner">
+            <div class="ai-panel-header">
+                <div>
+                    <p class="ai-panel-eyebrow">AI Concierge</p>
+                    <p class="ai-panel-note">Curated responses — not a live assistant.</p>
+                </div>
+                <button class="ai-panel-close" id="ai-close" aria-label="Close AI Concierge">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="ai-intents" id="ai-intents" role="list" aria-label="Concierge options">
+                <!-- Intent chips injected by main.js -->
+            </div>
+
+            <div class="ai-response" id="ai-response" aria-live="polite" hidden>
+                <p class="ai-response-title" id="ai-response-title"></p>
+                <p class="ai-response-body" id="ai-response-body"></p>
+            </div>
+        </div>
+    </div>
+    <div class="ai-backdrop" id="ai-backdrop" aria-hidden="true"></div>
+
+    <!-- ====================================================
+         CART DRAWER
+    ===================================================== -->
+    <div class="cart-drawer" id="cart-drawer" aria-hidden="true" role="dialog" aria-label="Your cart" aria-modal="true">
+        <div class="cart-drawer-inner">
+            <div class="cart-header">
+                <p class="cart-title">Your Order</p>
+                <button class="cart-close" id="cart-close" aria-label="Close cart">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <!-- Line items injected by main.js -->
+            </div>
+
+            <div class="cart-empty" id="cart-empty" hidden>
+                <p>Your order is empty.</p>
+                <p class="cart-empty-sub">Browse the collection and add what you would like.</p>
+            </div>
+
+            <div class="cart-footer" id="cart-footer">
+                <div class="cart-subtotal">
+                    <span>Subtotal</span>
+                    <span class="cart-subtotal-amount" id="cart-subtotal">—</span>
+                </div>
+                <button class="cart-enquiry-btn" id="cart-enquiry-btn">
+                    Place Order
+                </button>
+                <button class="cart-continue-btn" id="cart-continue-btn">
+                    Continue Browsing
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-backdrop" id="cart-backdrop" aria-hidden="true"></div>
+
+    <!-- ====================================================
+         ORDER SUCCESS MODAL
+    ===================================================== -->
+    <div class="order-modal" id="order-modal" aria-hidden="true" role="dialog" aria-label="Order Confirmation" aria-modal="true">
+        <div class="order-modal-card">
+            <div class="order-modal-icon">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <circle cx="24" cy="24" r="23" stroke="#FFD700" stroke-width="2"/>
+                    <path d="M14 24l7 7 13-13" stroke="#FFD700" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <h3 class="order-modal-title">Order Placed Successfully!</h3>
+            <p class="order-modal-sub">Thank you for ordering with CREMA VELLUTO. Your artisan gelato is being prepared in small batches.</p>
+            
+            <div class="order-summary-box" id="order-summary-box">
+                <!-- Injected summary by main.js -->
+            </div>
+
+            <button class="order-modal-close" id="order-modal-close">Back to Gelateria</button>
+        </div>
+    </div>
+    <div class="order-backdrop" id="order-backdrop" aria-hidden="true"></div>
+
+    <!-- ====================================================
+         SCRIPTS
+    ===================================================== -->
+    <script src="js/products.js?v=11.0"></script>
+    <script src="js/main.js?v=11.0"></script>
+</body>
+</html>
