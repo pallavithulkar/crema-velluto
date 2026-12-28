@@ -17,7 +17,8 @@
     <script src="https://unpkg.com/headroom.js@0.12.0/dist/headroom.min.js"></script>
 
     <!-- Site styles -->
-    <link rel="stylesheet" href="css/style.css?v=11.0">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css?v=12.0">
 </head>
 <body>
     <!-- Top reading scroll progress bar -->
@@ -84,10 +85,10 @@
             loop
             playsinline
             preload="metadata"
-            poster="assets/images/Crema Velluto Gelateria at Blue Hour.png"
+            poster="assets/images/Crema Velluto Gelateria at Blue Hour.webp"
             aria-hidden="true"
         >
-            <source src="assets/videos/🎬_SCENE_—_GELATERIA_EXPERIE_gwr_video_mvp.mp4" type="video/mp4">
+            <source src="assets/videos/hero-gelateria.mp4" type="video/mp4">
         </video>
 
         <div class="hero-overlay">
@@ -155,7 +156,7 @@
                     muted
                     loop
                     playsinline
-                    poster="assets/images/Exploded Gelato Sundae in a Warm Café.png"
+                    poster="assets/images/Exploded Gelato Sundae in a Warm Café.webp"
                     aria-label="Exploded view of a gelato sundae — layers separate as the video plays"
                 >
                     <source src="assets/videos/deep_exploded_gwr_video_mvp.mp4" type="video/mp4">
@@ -163,12 +164,11 @@
 
                 <!-- Ingredient labels positioned around the component -->
                 <div class="ingredient-ring" aria-hidden="true">
-                    <span class="ingredient-label" data-threshold="0.10" style="--angle: -60deg; --dist: 180px;">Pistachio<br>Gelato</span>
                     <span class="ingredient-label" data-threshold="0.25" style="--angle: 20deg; --dist: 180px;">Crisp<br>Wafer</span>
                     <span class="ingredient-label" data-threshold="0.40" style="--angle: 100deg; --dist: 180px;">Roasted<br>Nuts</span>
                     <span class="ingredient-label" data-threshold="0.55" style="--angle: 170deg; --dist: 180px;">Mascarpone<br>Cream</span>
                     <span class="ingredient-label" data-threshold="0.70" style="--angle: 230deg; --dist: 180px;">Dark<br>Chocolate</span>
-                    <span class="ingredient-label" data-threshold="0.85" style="--angle: 300deg; --dist: 180px;">Fresh<br>Fruit</span>
+                    <span class="ingredient-label" data-threshold="0.85" style="--angle: 278deg; --dist: 175px;">Fresh<br>Fruit</span>
                     <span class="ingredient-label ingredient-label--final" data-threshold="1.00" style="--angle: 0deg; --dist: 180px;">The<br>Finished<br>Piece</span>
                 </div>
             </div>
@@ -198,7 +198,7 @@
                 <div class="craft-visual">
                     <div class="craft-img-wrap craft-img-wrap--primary">
                         <img
-                            src="assets/images/Decadent Cherry Chocolate Sundae (1).png"
+                            src="assets/images/Decadent Cherry Chocolate Sundae (1).webp"
                             alt="A cherry chocolate sundae — dark chocolate gelato, cherry compote, and mascarpone"
                             loading="lazy"
                             decoding="async"
@@ -206,7 +206,7 @@
                     </div>
                     <div class="craft-img-wrap craft-img-wrap--secondary">
                         <img
-                            src="assets/images/Strawberry Raspberry Pistachio Parfait.png"
+                            src="assets/images/Strawberry Raspberry Pistachio Parfait.webp"
                             alt="A strawberry and raspberry parfait with pistachio crumble"
                             loading="lazy"
                             decoding="async"
@@ -250,7 +250,7 @@
     <section class="atmosphere-section" id="atmosphere" aria-label="The CREMA VELLUTO atmosphere">
         <div class="atmosphere-bg" id="atmosphere-bg">
             <img
-                src="assets/images/Crema Velluto Gelateria at Blue Hour.png"
+                src="assets/images/Crema Velluto Gelateria at Blue Hour.webp"
                 alt="CREMA VELLUTO gelateria at blue hour — the counter lit in warm amber"
                 class="atmosphere-img"
                 loading="lazy"
@@ -280,11 +280,37 @@
                     <p>Not a patisserie that added gelato. Not a café that rebranded ice cream. A gelateria — built from the counter outward — where the product and the space carry the same weight of attention.</p>
                     <p>Every flavour on the counter is made in-house, in small batches, to the same recipe. The pastry is baked the same morning it is served. The gelato is churned often enough that what you are eating is rarely more than a few hours old.</p>
                     <p>That is the premise. Everything else follows from it.</p>
+
+                    <!-- Story Highlights & Fake Data Stats -->
+                    <div class="about-stats-grid">
+                        <div class="about-stat-item">
+                            <span class="about-stat-number">1984</span>
+                            <span class="about-stat-label">Founded in Milano</span>
+                        </div>
+                        <div class="about-stat-item">
+                            <span class="about-stat-number">36+</span>
+                            <span class="about-stat-label">Daily Fresh Batches</span>
+                        </div>
+                        <div class="about-stat-item">
+                            <span class="about-stat-number">100%</span>
+                            <span class="about-stat-label">Organic Ingredients</span>
+                        </div>
+                        <div class="about-stat-item">
+                            <span class="about-stat-number">12</span>
+                            <span class="about-stat-label">Master Gelatieri</span>
+                        </div>
+                    </div>
+
+                    <!-- Founder Quote -->
+                    <blockquote class="about-quote">
+                        “Gelato is not just dessert — it is an art of temperature, patience, and absolute honesty of ingredient.”
+                        <cite>— Marco &amp; Matteo Rossi, Master Gelatieri</cite>
+                    </blockquote>
                 </div>
                 <aside class="about-visual" aria-label="A moment from the counter">
                     <img
                         class="about-visual-img"
-                        src="assets/images/Artisanal Gelato Tasting in a Cozy Café.png"
+                        src="assets/images/Artisanal Gelato Tasting in a Cozy Café.webp"
                         alt="An artisanal gelato tasting on a café table — a moment of quiet attention"
                         loading="lazy"
                         decoding="async"
@@ -301,7 +327,7 @@
     <section class="final-cta-section" id="final-cta" aria-label="Visit CREMA VELLUTO">
         <div class="final-cta-bg">
             <img
-                src="assets/images/Luxury Trio Gelato with Pistachios.png"
+                src="assets/images/Luxury Trio Gelato with Pistachios.webp"
                 alt="A luxury trio gelato with pistachios — the signature presentation"
                 loading="lazy"
                 decoding="async"
@@ -343,10 +369,10 @@
             <div class="footer-col">
                 <p class="footer-heading">Visit</p>
                 <ul class="footer-links footer-info">
-                    <li>Address — <em>placeholder</em></li>
-                    <li>City — <em>placeholder</em></li>
-                    <li>Hours — <em>placeholder</em></li>
-                    <li>Contact — <em>placeholder</em></li>
+                    <li><strong>Address:</strong> Via Montenapoleone 18</li>
+                    <li><strong>City:</strong> Milano, Italy 20121</li>
+                    <li><strong>Hours:</strong> Mon – Sun: 10:00 – 23:30</li>
+                    <li><strong>Contact:</strong> +39 02 8901 2345 · ciao@cremavelluto.it</li>
                 </ul>
             </div>
         </div>
@@ -450,7 +476,7 @@
     <!-- ====================================================
          SCRIPTS
     ===================================================== -->
-    <script src="js/products.js?v=11.0"></script>
-    <script src="js/main.js?v=11.0"></script>
+    <script src="js/products.js?v=12.0"></script>
+    <script src="js/main.js?v=12.0"></script>
 </body>
 </html>

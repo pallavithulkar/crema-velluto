@@ -21,7 +21,7 @@
             name: 'Pistachio di Bronte',
             tag: 'Signature · Cone',
             desc: 'A single golden waffle cone cradles a slow-churned scoop of Sicilian pistachio, finished with a whisper of sea salt.',
-            image: IMG + 'Pistachio Gelato in a Golden Waffle Cone.png',
+            image: IMG + 'Pistachio Gelato in a Golden Waffle Cone.webp',
             swatch: '#A8B574',
             price: 420,
             tags: ['pistachio']
@@ -31,7 +31,7 @@
             name: 'Luxury Trio · Pistachio',
             tag: 'Three-Scoop Presentation',
             desc: 'Pistachio, vanilla bean and dark chocolate layered into a porcelain cup — a small theatre of three flavours.',
-            image: IMG + 'Luxury Trio Gelato with Pistachios.png',
+            image: IMG + 'Luxury Trio Gelato with Pistachios.webp',
             swatch: '#9CB071',
             price: 580,
             tags: ['pistachio', 'chocolate', 'vanilla']
@@ -41,7 +41,7 @@
             name: 'Warm Gelateria Trio',
             tag: 'House Selection',
             desc: 'A trio served in the glow of a warm gelateria — roasted hazelnut, crema and a deep chocolate pour.',
-            image: IMG + 'Luxury Gelato Trio in a Warm Gelateria.png',
+            image: IMG + 'Luxury Gelato Trio in a Warm Gelateria.webp',
             swatch: '#7B4B2A',
             price: 540,
             tags: ['hazelnut', 'chocolate', 'vanilla']
@@ -51,7 +51,7 @@
             name: 'Five-Scoop Discovery',
             tag: 'Sharing Plate',
             desc: 'Five small scoops on a single tray — pistachio, hazelnut, vanilla, strawberry and dark chocolate.',
-            image: IMG + 'Five-Scoop Gelato Delight.png',
+            image: IMG + 'Five-Scoop Gelato Delight.webp',
             swatch: '#C4813A',
             price: 750,
             tags: ['pistachio', 'hazelnut', 'vanilla', 'fruit', 'chocolate']
@@ -61,7 +61,7 @@
             name: 'Elegant Tasting Tray',
             tag: 'Editor’s Flight',
             desc: 'A neat tasting tray of single-quenelle scoops, designed to be tasted in a particular order.',
-            image: IMG + 'Elegant Gelato Tasting Tray (1).png',
+            image: IMG + 'Elegant Gelato Tasting Tray (1).webp',
             swatch: '#D4B48A',
             price: 680,
             tags: ['vanilla', 'pistachio', 'hazelnut']
@@ -71,7 +71,7 @@
             name: 'Caffè Tasting Flight',
             tag: 'Slow Tasting',
             desc: 'Five small quenelles arranged on a café table — a still moment of the day.',
-            image: IMG + 'Artisanal Gelato Tasting in a Cozy Café (1).png',
+            image: IMG + 'Artisanal Gelato Tasting in a Cozy Café (1).webp',
             swatch: '#B58968',
             price: 650,
             tags: ['vanilla', 'pistachio', 'hazelnut', 'chocolate']
@@ -81,7 +81,7 @@
             name: 'Cherry Chocolate Sundae',
             tag: 'Decadent',
             desc: 'Dark chocolate gelato, a glossy cherry compote and whipped mascarpone, built in a tall sundae glass.',
-            image: IMG + 'Decadent Cherry Chocolate Sundae (1).png',
+            image: IMG + 'Decadent Cherry Chocolate Sundae (1).webp',
             swatch: '#6E2A2A',
             price: 490,
             tags: ['chocolate', 'fruit']
@@ -91,7 +91,7 @@
             name: 'Pistachio & Cherry',
             tag: 'Garnish',
             desc: 'A single scoop of pistachio gelato crowned with a stem of fresh cherry — quiet and exact.',
-            image: IMG + 'Pistachio Gelato with Cherry Garnish.png',
+            image: IMG + 'Pistachio Gelato with Cherry Garnish.webp',
             swatch: '#7C8E54',
             price: 450,
             tags: ['pistachio', 'fruit']
@@ -101,7 +101,7 @@
             name: 'Strawberry Raspberry Parfait',
             tag: 'Layered',
             desc: 'Strawberry and raspberry layered with a pistachio crumble — a parfait built like a small cake.',
-            image: IMG + 'Strawberry Raspberry Pistachio Parfait.png',
+            image: IMG + 'Strawberry Raspberry Pistachio Parfait.webp',
             swatch: '#C25450',
             price: 520,
             tags: ['fruit', 'pistachio']
@@ -111,7 +111,7 @@
             name: 'Hazelnut & Chocolate',
             tag: 'Caffè Pairing',
             desc: 'Roasted hazelnut and dark chocolate, served alongside an espresso in a small café glass.',
-            image: IMG + 'Hazelnut Chocolate Gelato in a Cozy Café.png',
+            image: IMG + 'Hazelnut Chocolate Gelato in a Cozy Café.webp',
             swatch: '#5A3A2A',
             price: 480,
             tags: ['hazelnut', 'chocolate']
@@ -121,7 +121,7 @@
             name: 'Coffee Tiramisù',
             tag: 'After-Dinner',
             desc: 'Coffee-soaked savoiardi folded through mascarpone gelato — tiramisù as a frozen dessert.',
-            image: IMG + 'Coffee Tiramisu Gelato Delight.png',
+            image: IMG + 'Coffee Tiramisu Gelato Delight.webp',
             swatch: '#3E2418',
             price: 490,
             tags: ['chocolate']
@@ -131,7 +131,7 @@
             name: 'Berry Caffè',
             tag: 'Café Glass',
             desc: 'A bowl of mixed-berry gelato served in a café glass — clean, simple, deliberate.',
-            image: IMG + 'Berry Gelato in a Cozy Café.png',
+            image: IMG + 'Berry Gelato in a Cozy Café.webp',
             swatch: '#8E2A48',
             price: 460,
             tags: ['fruit']
@@ -147,7 +147,7 @@
             name: 'Pistachio Pairing',
             tag: 'Pastry + Gelato',
             desc: 'A buttery pistachio pastry set beside a single quenelle of pistachio gelato — two temperatures, one ingredient.',
-            image: IMG + 'Pistachio Pastry and Ice Cream (1).png',
+            image: IMG + 'Pistachio Pastry and Ice Cream (1).webp',
             swatch: '#9CB071',
             price: 480,
             tags: ['pistachio']
@@ -157,7 +157,7 @@
             name: 'Pistachio Pastry',
             tag: 'Counter Still Life',
             desc: 'A counter-side arrangement of pistachio pastry, photographed in the late-afternoon light of the gelateria.',
-            image: IMG + 'Pistachio Pastry Café Still Life (1).png',
+            image: IMG + 'Pistachio Pastry Café Still Life (1).webp',
             swatch: '#B7A570',
             price: 380,
             tags: ['pistachio']
@@ -167,7 +167,7 @@
             name: 'Artisan Tasting Plate',
             tag: 'Gelateria Plate',
             desc: 'A small tasting plate of pastries and gelato arranged on a marble counter — a moment of editor’s choice.',
-            image: IMG + 'Artisanal Gelato Tasting in a Cozy Café.png',
+            image: IMG + 'Artisanal Gelato Tasting in a Cozy Café.webp',
             swatch: '#A8826A',
             price: 620,
             tags: ['vanilla', 'chocolate']
@@ -177,7 +177,7 @@
             name: 'Coffee Tiramisù & Gelato',
             tag: 'Specialità Italiana',
             desc: 'Handcrafted espresso-soaked ladyfingers, rich mascarpone cream and a quenelle of slow-churned gelato.',
-            image: IMG + 'Coffee Tiramisu Gelato Delight.png',
+            image: IMG + 'Coffee Tiramisu Gelato Delight.webp',
             swatch: '#5A3D28',
             price: 520,
             tags: ['chocolate', 'pastry']
@@ -187,7 +187,7 @@
             name: 'Wild Berry Pastry & Gelato',
             tag: 'Fruit & Cream',
             desc: 'A freshly baked berry tart paired with slow-churned wild berry gelato and mint leaf garnish.',
-            image: IMG + 'Berry Gelato in a Cozy Café.png',
+            image: IMG + 'Berry Gelato in a Cozy Café.webp',
             swatch: '#A83B4D',
             price: 490,
             tags: ['fruit', 'pastry']
@@ -197,7 +197,7 @@
             name: 'Hazelnut Chocolate Fondant',
             tag: 'Piedmont Hazelnut',
             desc: 'Warm cocoa fondant served with a sphere of roasted hazelnut gelato and crushed nuts.',
-            image: IMG + 'Hazelnut Chocolate Gelato in a Cozy Café.png',
+            image: IMG + 'Hazelnut Chocolate Gelato in a Cozy Café.webp',
             swatch: '#6B4226',
             price: 540,
             tags: ['hazelnut', 'chocolate', 'pastry']
