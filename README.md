@@ -9,6 +9,7 @@ A cinematic, editorial web application for a premier Italian gelateria and artis
 ## Live Demo & Repository
 
 - **Live Site (GitHub Pages):** [https://pallavithulkar.github.io/crema-velluto/](https://pallavithulkar.github.io/crema-velluto/)
+- **Live Site (Netlify):** [https://dynamic-eclair-557764.netlify.app/](https://dynamic-eclair-557764.netlify.app/)
 - **GitHub Repository:** [https://github.com/pallavithulkar/crema-velluto](https://github.com/pallavithulkar/crema-velluto)
 
 ---
