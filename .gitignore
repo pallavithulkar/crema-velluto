@@ -11,3 +11,11 @@ Thumbs.db
 # Temp
 *.tmp
 *.log
+
+# Playwright / screenshots
+screenshots/
+
+# Local Agent Skills
+.agents/
+.claude/
+skills-lock.json

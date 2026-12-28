@@ -34,8 +34,8 @@
                 unpinned: 'headroom--unpinned',
                 top: 'headroom--top',
                 'not-top': 'headroom--scrolled',
-                bottom: '',
-                bottom2: ''
+                bottom: 'headroom--bottom',
+                notBottom: 'headroom--not-bottom'
             },
             onPin: function () {
                 header.style.transition = 'none';
@@ -269,8 +269,8 @@
                         data-tag="${product.tag}"
                         data-price="${product.price}"
                         data-image="${product.image}"
-                        aria-label="Add ${product.name} to order"
-                    >Add</button>
+                        aria-label="Add ${product.name} to cart"
+                    ><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Add to Cart</button>
                 </div>
             </div>
         `;
@@ -487,23 +487,29 @@
 
             if (orderModal && orderBackdrop) {
                 orderModal.classList.add('is-open');
+                orderModal.setAttribute('aria-hidden', 'false');
                 orderBackdrop.classList.add('is-open');
                 document.body.classList.add('is-locked');
+                if (orderModalClose) orderModalClose.focus();
             }
 
             // Clear cart
             cart = [];
-            saveCart();
-            renderCart();
+            cartSave();
+            cartRender();
+            updateCartCount();
         });
     }
 
+    function closeOrderModal() {
+        if (!orderModal || !orderBackdrop) return;
+        orderModal.classList.remove('is-open');
+        orderModal.setAttribute('aria-hidden', 'true');
+        orderBackdrop.classList.remove('is-open');
+        document.body.classList.remove('is-locked');
+    }
+
     if (orderModalClose && orderModal && orderBackdrop) {
-        function closeOrderModal() {
-            orderModal.classList.remove('is-open');
-            orderBackdrop.classList.remove('is-open');
-            document.body.classList.remove('is-locked');
-        }
         orderModalClose.addEventListener('click', closeOrderModal);
         orderBackdrop.addEventListener('click', closeOrderModal);
     }
@@ -631,9 +637,10 @@
     // ──────────────────────────────────────────────
     document.addEventListener('keydown', e => {
         if (e.key !== 'Escape') return;
-        if (cartDrawer.classList.contains('is-open')) closeCart();
-        if (aiPanel.classList.contains('is-open'))    closeAIPanel();
-        if (mobileMenu.classList.contains('is-open')) closeMobileMenu();
+        if (orderModal && orderModal.classList.contains('is-open')) closeOrderModal();
+        if (cartDrawer && cartDrawer.classList.contains('is-open')) closeCart();
+        if (aiPanel && aiPanel.classList.contains('is-open'))       closeAIPanel();
+        if (mobileMenu && mobileMenu.classList.contains('is-open')) closeMobileMenu();
     });
 
     // ──────────────────────────────────────────────
